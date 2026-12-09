@@ -1,0 +1,16 @@
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+
+# Ambientes virtuais
+.venv/
+venv/
+
+# Configurações locais
+.vscode/
+
+# Variáveis de ambiente
+.env
+
+# Arquivo de testes pessoais
+teste.py
